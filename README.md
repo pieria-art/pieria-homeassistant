@@ -7,6 +7,9 @@ Requires a Pieria server with the public API v1 and Home Assistant 2026.2 or new
 no cloud. Optional features (pause, quiet, show) are detected from the server's `/info`
 `api_features`; entities and services for a feature the server does not advertise are not created.
 
+No Pieria server yet? On Home Assistant OS you can run one on the same machine with the
+[Pieria add-on](https://github.com/pieria-art/pieria-homeassistant-addon), then connect this integration to it.
+
 ## Install (HACS custom repository)
 
 1. HACS -> three-dot menu -> **Custom repositories** -> add this repository's URL, category **Integration**.
